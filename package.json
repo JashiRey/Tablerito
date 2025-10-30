@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "yarn --cwd tablerito dev",
+    "build": "yarn --cwd tablerito build",
+    "start": "yarn --cwd tablerito start",
+    "lint": "yarn --cwd tablerito lint"
+  },
+  "dependencies": {
+    "yarn": "^1.22.22"
+  }
+}
